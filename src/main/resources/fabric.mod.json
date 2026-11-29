@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "skyevents",
+  "version": "0.1.0",
+  "name": "Sky Events",
+  "description": "Random sky events: meteor showers, aurora, green twilight, sky lanterns, breeze, supernovae and windy days with balloons.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.skyevents.SkyEventsClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "skyevents.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/skyevents/icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "key.skyevents.open_config": "Sky Events settings",
+  "key.category.skyevents.main": "Sky Events",
+  "skyevents.config.title": "Sky Events: event chances",
+  "skyevents.config.hint": "Chance that the event happens in its time slot. 0% = never, 100% = always",
+  "skyevents.config.reset": "Reset",
+  "skyevents.config.off": "Off",
+  "skyevents.event.meteor_shower": "Meteor shower",
+  "skyevents.event.aurora": "Aurora",
+  "skyevents.event.green_twilight": "Green twilight",
+  "skyevents.event.sky_lanterns": "Sky lanterns",
+  "skyevents.event.breeze": "Breeze",
+  "skyevents.event.bright_stars": "Supernovae",
+  "skyevents.event.windy_day": "Windy day"
+}

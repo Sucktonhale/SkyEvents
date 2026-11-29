@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.skyevents.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkyRendererMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

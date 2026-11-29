@@ -1,0 +1,15 @@
+{
+  "key.skyevents.open_config": "Настройки Sky Events",
+  "key.category.skyevents.main": "Sky Events",
+  "skyevents.config.title": "Sky Events: шансы событий",
+  "skyevents.config.hint": "Шанс, что событие произойдёт в свой отрезок времени. 0% = никогда, 100% = всегда",
+  "skyevents.config.reset": "Сбросить",
+  "skyevents.config.off": "Выкл.",
+  "skyevents.event.meteor_shower": "Метеоритный дождь",
+  "skyevents.event.aurora": "Северное сияние",
+  "skyevents.event.green_twilight": "Зелёные сумерки",
+  "skyevents.event.sky_lanterns": "Небесные фонарики",
+  "skyevents.event.breeze": "Ветерок",
+  "skyevents.event.bright_stars": "Сверхновые",
+  "skyevents.event.windy_day": "Ветреный день"
+}
