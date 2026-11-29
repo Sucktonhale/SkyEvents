@@ -1,0 +1,1 @@
+This is a client-side visual mod that adds a variety of celestial events, such as meteor showers, auroras, lantern nights, and more. I believe Sky Events will be a great addition to your modpack; it will be actively updated with new celestial events.
